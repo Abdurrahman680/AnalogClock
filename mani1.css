@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: rgb(3, 3, 3);
+}
+body
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgb(247, 247, 250);
+}
+
+.container
+{
+    position: relative;
+
+     
+}
+.clock
+{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-color: white;
+   /* background-image: url(back10.jfif); */
+   background-repeat: no-repeat;
+   background-size: cover;
+   
+   border: 10px solid black;
+
+   border-style:dashed;
+      box-shadow:0px 0px 20px 10px rgba(19, 8, 8, 0.999);
+    /* box-shadow:inset 0px 0px 20px 10px rgb(0,0,0,0.6); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.clock span{
+    position: absolute;
+    transform: rotate(calc(30deg * var(--i)));
+    inset:12px; /*this hold the numbering in */
+    text-align: center;
+}
+.clock span b{
+    transform: rotate(calc(-30deg * var(--i)));
+    display: inline-block;
+    font-size: 35px;
+}
+.clock::before{
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-radius:50%;
+    background-color: white;
+    border: 1px solid black;
+}
+.hand
+{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+/* soiyoun ko handle ker raha hai */
+.hand i
+{
+position: absolute;
+background-color: var(--clr);
+width: 4px;
+height: 80px;
+border-top-left-radius: 100%;
+border-top-right-radius: 100%;
+}
+#hour i {
+    height: 80px; /* Length of the hour hand */
+}
+
+#minut i {
+    height: 100px; /* Length of the minute hand */
+}
+
+#sec i {
+    width: 3px;
+    height: 110px; /* Length of the second hand */
+}
